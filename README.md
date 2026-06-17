@@ -16,9 +16,9 @@ I work on security problems that appear when AI agents move from text-only workf
 
 ## Featured Repositories
 
-- **MCPScan 2.0**: benchmark-driven MCP security analysis for agent tool ecosystems.
-- **Embodied Agent Security**: threat models for agents that perceive, plan, call tools, and act in the physical world.
-- **Agent Security Research Map**: a public map connecting tool security, trust, perception, internal state, and physical action.
+- **[MCPScan 2.0](https://github.com/Watchbegins/mcpscan-2.0)**: benchmark-driven MCP security scanner research for AI Agent tool ecosystems.
+- **[Embodied Agent Security](https://github.com/Watchbegins/embodied-agent-security)**: threat models for agents that perceive, plan, call tools, and act in the physical world.
+- **[Agent Security Research Map](https://github.com/Watchbegins/agent-security-research-map)**: a public map connecting tool security, trust, perception, internal state, and physical action.
 
 ## Research Map
 
